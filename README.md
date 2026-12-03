@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="libhyle-react logo" width="220" />
+</p>
+
 # @tty-pt/hyle-react
 
 [![npm version](https://img.shields.io/npm/v/@tty-pt/hyle-react.svg)](https://www.npmjs.com/package/@tty-pt/hyle-react)

@@ -5,15 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [1.1.0] - 2026-12-02
 
 ### Added
 - **Automated Software Docs Publishing (`.github/workflows/ci.yml`)**:
   - Wired `docs` job calling `tty-pt/ci/.github/workflows/docs.yml@main` to publish package documentation on release tags (`cfa522b`).
-
-## [1.1.0] - 2026-12-02
-
-### Added
 - **Client-Side Pagination in `<HyleTable>` (`npm/dist/index.js`, `npm/dist/index.d.ts`, `npm/tests/hyle-react.test.mjs`)**:
   - Added optional `page` and `perPage` props to `HyleTableProps` / `<HyleTable>` so unsliced datasets are sorted first and then sliced to the clamped page window (`d177652`).
 
